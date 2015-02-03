@@ -1,0 +1,1 @@
+Contract Containers are stored and can be accessed using the Codius Registry Service, which is based directly on the [Docker Registry API](http://docs.docker.com/reference/api/registry_api/)
