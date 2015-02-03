@@ -54,3 +54,13 @@ DELETE /instances/:uid
 Response Body:
 - Instance
   - state
+
+## Get a Quote to run a Container
+
+Provide a Codius Manifest json which includes requirements for compute resources and the Bil
+````
+POST /quotes
+````
+
+Request Params:
+- manifest
