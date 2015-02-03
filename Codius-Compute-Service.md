@@ -61,6 +61,11 @@ Provide a Codius Manifest json which includes requirements for compute resources
 ````
 POST /quotes
 ````
-
 Request Params:
 - manifest
+
+Response Body:
+- manifest_hash
+- price (Codius Processing Units)
+- interval (Milliseconds)
+- signature (WebToken)
