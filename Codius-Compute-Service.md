@@ -57,7 +57,7 @@ Response Body:
 
 ## Get a Quote to run a Container
 
-Provide a Codius Manifest json which includes requirements for compute resources and the Bil
+Provide a Codius Manifest json which includes requirements for compute resources and computes the price of using those resources.
 ````
 POST /quotes
 ````
