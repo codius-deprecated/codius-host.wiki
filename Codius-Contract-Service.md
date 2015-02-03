@@ -37,6 +37,9 @@ Request Parameters:
 - container (multipart binary upload)
 
 Response Body:
+- success (Boolean)
+- hash
+- signature
 
 Response Errors:
 - insufficient_funds
