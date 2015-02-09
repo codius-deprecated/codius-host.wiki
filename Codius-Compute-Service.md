@@ -29,7 +29,7 @@ Response Body:
 GET /instances
 ````
 
-Response Body: Array of Instances
+Response Body:
 - Array of Instances
 
 ## Get info of a single Running Container
