@@ -27,3 +27,19 @@ Request Parameters:
 
 Response Body:
 - balance (cpu)
+
+## Retrieve Contract Credits
+````
+GET /contracts/:uid/credits
+````
+
+Response Body:
+- Array of credits
+
+## Retrieve Contract Debits
+````
+GET /contracts/:uid/debits
+````
+
+Response Body:
+- Array of debits
