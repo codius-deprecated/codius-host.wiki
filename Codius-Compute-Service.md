@@ -10,7 +10,7 @@ POST /instances
 ````
 Request Parameters:
 - container_uri
-- uid
+- token
 - type
 - variables
 - port
@@ -18,7 +18,7 @@ Request Parameters:
 Response Body:
 - Instance
   - state
-  - uid
+  - token
   - container_hash
   - container_uri
   - ip_address
@@ -34,13 +34,13 @@ Response Body:
 
 ## Get info of a single Running Container
 ````
-GET /instances/:uid
+GET /instances/:token
 ````
 
 Response Body:
 - Instance
   - state
-  - uid
+  - token
   - container_hash
   - container_uri
   - ip_address
@@ -49,7 +49,7 @@ Response Body:
 ## Stop a Running Container
 
 ````
-DELETE /instances/:uid
+DELETE /instances/:token
 ````
 Response Body:
 - Instance
