@@ -2,14 +2,14 @@ Contracts are financed based on rules surrounding their account balance, which i
 
 ## Get Contract Balance
 ````
-GET /contracts/:uid
+GET /contracts/:token
 ````
 Response Body:
 - balance (cpu)
 
 ## Credit Contract Balance
 ````
-POST /contracts/:uid/credits
+POST /contracts/:token/credits
 ````
 Request Parameters:
 - amount (cpu)
@@ -20,7 +20,7 @@ Response Body:
 
 ## Debit Contract Balance
 ````
-POST /contracts/:uid/debits
+POST /contracts/:token/debits
 ````
 Request Parameters:
 - amount (cpu)
@@ -30,7 +30,7 @@ Response Body:
 
 ## Retrieve Contract Credits
 ````
-GET /contracts/:uid/credits
+GET /contracts/:token/credits
 ````
 
 Response Body:
@@ -38,7 +38,7 @@ Response Body:
 
 ## Retrieve Contract Debits
 ````
-GET /contracts/:uid/debits
+GET /contracts/:token/debits
 ````
 
 Response Body:
