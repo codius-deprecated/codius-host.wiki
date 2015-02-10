@@ -8,7 +8,7 @@ Request Parameters:
 - manifest
 
 Response Body:
-- uid
+- token
 - payment_uris (Array)
 - balance
 - minimum
@@ -18,7 +18,7 @@ Response Body:
 
 ## Retrieve Contract Meta Data
 ````
-GET /contracts/:uid
+GET /contracts/:token
 ````
 Response Body:
 - payment_uris (Array)
@@ -31,7 +31,7 @@ Response Body:
 
 ## Upload a Contract Container
 ````
-POST /contracts/:uid/containers
+POST /contracts/:token/containers
 ````
 Request Parameters:
 - container (multipart binary upload)
